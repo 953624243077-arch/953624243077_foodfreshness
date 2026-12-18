@@ -1,0 +1,28 @@
+# Food Freshness Detection System
+
+**Objective:** To detect whether fruits and vegetables are fresh or spoiled using Deep Learning.
+
+**Technologies:**
+- Python
+- CNN
+- TensorFlow
+- Flask
+- HTML, CSS
+- SQLite
+
+**Features:**
+1. Upload food images.
+2. Detect fresh or spoiled food.
+3. Display prediction results.
+4. Show confidence percentage.
+5. Store detection history.
+
+**Working Process:**
+1. Upload an image.
+2. Process the image.
+3. Analyze using CNN.
+4. Display freshness prediction.
+
+**Expected Output:** Fresh or Spoiled.
+
+**Conclusion:** This project uses AI and image processing to identify visible food freshness characteristics and help reduce food waste.
